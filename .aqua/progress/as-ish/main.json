@@ -1,3 +1,4 @@
 {"version":1,"timeZone":"Asia/Calcutta","entries":[
+{"id":"bfacfd6f-d2e5-434a-9055-d2a9db1f9f3b","platform":"leetcode","slug":"longest-substring-without-repeating-characters","title":"3. Longest Substring Without Repeating Characters","url":"https://leetcode.com/problems/longest-substring-without-repeating-characters/","language":"Java","problemNumber":"3","difficulty":"Medium","path":"LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java","timestamp":1798369862722,"syncedAt":1798369870864},
 {"id":"ce2d7cd8-5325-4167-a7ff-43cb083044a2","platform":"leetcode","slug":"traffic-signal-color","title":"3894. Traffic Signal Color","url":"https://leetcode.com/problems/traffic-signal-color/","language":"Java","problemNumber":"3894","difficulty":"Easy","path":"LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java","timestamp":1798369776383,"syncedAt":1798369784329}
 ]}
