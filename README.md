@@ -17,7 +17,7 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **1** |
+| Problems solved | **2** |
 | Primary language | **Java** |
 | Current streak | **1 days** |
 | Longest streak | **1 days** |
@@ -30,7 +30,7 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">1</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">2</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
@@ -49,16 +49,16 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>1</strong></td><td align="right">100.0%</td></tr>
-<tr><td>🟡 Medium</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>1</strong></td><td align="right">50.0%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>1</strong></td><td align="right">50.0%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>⚪ Unknown</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>1</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>2</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">1</td><td align="right">100.0%</td><td>`██████`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">2</td><td align="right">100.0%</td><td>`██████`</td></tr>
 </table>
 </details>
 
@@ -100,7 +100,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **10 problems** — 9 remaining.
+Next milestone: **10 problems** — 8 remaining.
 
 </details>
 
@@ -110,12 +110,13 @@ Next milestone: **10 problems** — 9 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/traffic-signal-color/">3894. Traffic Signal Color ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/">3. Longest Substring Without Repeating Characters ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/traffic-signal-color/">3894. Traffic Signal Color ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>1 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>2 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -147,6 +148,23 @@ Next milestone: **10 problems** — 9 remaining.
 </table>
 </div>
 
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">🟡 Medium (1)</summary>
+
+| Solution | Platform |
+| :--- | :---: |
+| [3. Longest Substring Without Repeating Characters](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | LeetCode |
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
 </details>
 
 </td></tr>
@@ -165,10 +183,11 @@ Next milestone: **10 problems** — 9 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (1)</summary>
+<summary align="center">☕ Java (2)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [3. Longest Substring Without Repeating Characters](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | LeetCode |
 | [3894. Traffic Signal Color](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | LeetCode |
 
 </details>
@@ -198,6 +217,7 @@ Next milestone: **10 problems** — 9 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [3. 3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
 | [3894. 3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) |
 
 </td>
@@ -236,7 +256,7 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 1 Solved Problems</summary>
+<summary align="center">View All 2 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -244,7 +264,8 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
+| 1 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
+| 2 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
 
 </td>
 </tr>
