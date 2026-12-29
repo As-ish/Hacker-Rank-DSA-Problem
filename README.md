@@ -17,10 +17,10 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **7** |
+| Problems solved | **8** |
 | Primary language | **Java** |
-| Current streak | **2 days** |
-| Longest streak | **2 days** |
+| Current streak | **3 days** |
+| Longest streak | **3 days** |
 
 </details>
 
@@ -30,10 +30,10 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">6</td><td><code>█████████░</code> 85.7%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">7</td><td><code>█████████░</code> 87.5%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
-<tr><td><strong>HackerRank</strong></td><td align="right">1</td><td><code>█░░░░░░░░░</code> 14.3%</td><td><strong>🟢 Active</strong></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
+<tr><td><strong>HackerRank</strong></td><td align="right">1</td><td><code>█░░░░░░░░░</code> 12.5%</td><td><strong>🟢 Active</strong></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
 </table>
 
 ---
@@ -49,17 +49,17 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>2</strong></td><td align="right">28.6%</td></tr>
-<tr><td>🟡 Medium</td><td align="right"><strong>2</strong></td><td align="right">28.6%</td></tr>
-<tr><td>🔴 Hard</td><td align="right"><strong>2</strong></td><td align="right">28.6%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">14.3%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>7</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>2</strong></td><td align="right">25.0%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>3</strong></td><td align="right">37.5%</td></tr>
+<tr><td>🔴 Hard</td><td align="right"><strong>2</strong></td><td align="right">25.0%</td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">12.5%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>8</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">6</td><td align="right">85.7%</td><td>`█████░`</td></tr>
-<tr><td><strong>Java 7</strong></td><td align="right">1</td><td align="right">14.3%</td><td>`█░░░░░`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">7</td><td align="right">87.5%</td><td>`█████░`</td></tr>
+<tr><td><strong>Java 7</strong></td><td align="right">1</td><td align="right">12.5%</td><td>`█░░░░░`</td></tr>
 </table>
 </details>
 
@@ -76,9 +76,9 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Active coding days (last 12 months) | **2** |
-| Current coding streak | **2 days** |
-| Longest coding streak | **2 days** |
+| Active coding days (last 12 months) | **3** |
+| Current coding streak | **3 days** |
+| Longest coding streak | **3 days** |
 
 </details>
 
@@ -103,7 +103,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **10 problems** — 3 remaining.
+Next milestone: **10 problems** — 2 remaining.
 
 </details>
 
@@ -113,16 +113,16 @@ Next milestone: **10 problems** — 3 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://www.hackerrank.com/challenges/java-if-else/problem">Java If-Else ↗</a></td><td><kbd>🟩 HackerRank</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>&lt;/&gt; Java 7</kbd></td><td>28 Dec 2026</td><td><a href="HackerRank/java-if-else/java-if-else-java-7.txt">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/">23. Merge k Sorted Lists ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java">View code ↗</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/remove-element/">27. Remove Element ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0027-remove-element/0027-remove-element.java">View code ↗</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/longest-palindromic-substring/">5. Longest Palindromic Substring ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java">View code ↗</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/regular-expression-matching/">10. Regular Expression Matching ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/reverse-integer/">7. Reverse Integer ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0007-reverse-integer/0007-reverse-integer.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://www.hackerrank.com/challenges/java-if-else/problem">Java If-Else ↗</a></td><td><kbd>🟩 HackerRank</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>&lt;/&gt; Java 7</kbd></td><td>28 Dec 2026</td><td><a href="HackerRank/java-if-else/java-if-else-java-7.txt">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/">23. Merge k Sorted Lists ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java">View code ↗</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/remove-element/">27. Remove Element ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0027-remove-element/0027-remove-element.java">View code ↗</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/longest-palindromic-substring/">5. Longest Palindromic Substring ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>7 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>8 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -178,10 +178,11 @@ Next milestone: **10 problems** — 3 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🟡 Medium (2)</summary>
+<summary align="center">🟡 Medium (3)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [7. Reverse Integer](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | LeetCode |
 | [5. Longest Palindromic Substring](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | LeetCode |
 | [3. Longest Substring Without Repeating Characters](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | LeetCode |
 
@@ -209,10 +210,11 @@ Next milestone: **10 problems** — 3 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (6)</summary>
+<summary align="center">☕ Java (7)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [7. Reverse Integer](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | LeetCode |
 | [23. Merge k Sorted Lists](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | LeetCode |
 | [27. Remove Element](LeetCode/0027-remove-element/0027-remove-element.java) | LeetCode |
 | [5. Longest Palindromic Substring](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | LeetCode |
@@ -264,6 +266,7 @@ Next milestone: **10 problems** — 3 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [7. 7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) |
 | [23. 23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) |
 | [27. 27. Remove Element](https://leetcode.com/problems/remove-element/) | [Java](LeetCode/0027-remove-element/0027-remove-element.java) |
 | [5. 5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) |
@@ -309,7 +312,7 @@ No solved problems recorded for this platform yet. Browse the [CodeChef director
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 7 Solved Problems</summary>
+<summary align="center">View All 8 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -317,13 +320,14 @@ No solved problems recorded for this platform yet. Browse the [CodeChef director
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Java If-Else](https://www.hackerrank.com/challenges/java-if-else/problem) | HackerRank | <kbd>⚪ Unknown</kbd> | Java 7 | 28 Dec 2026 | [Java 7](HackerRank/java-if-else/java-if-else-java-7.txt) | — |
-| 2 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | — |
-| 3 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0027-remove-element/0027-remove-element.java) | — |
-| 4 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | — |
-| 5 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) | — |
-| 6 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
-| 7 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
+| 1 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | — |
+| 2 | [Java If-Else](https://www.hackerrank.com/challenges/java-if-else/problem) | HackerRank | <kbd>⚪ Unknown</kbd> | Java 7 | 28 Dec 2026 | [Java 7](HackerRank/java-if-else/java-if-else-java-7.txt) | — |
+| 3 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | — |
+| 4 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0027-remove-element/0027-remove-element.java) | — |
+| 5 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | — |
+| 6 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) | — |
+| 7 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
+| 8 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
 
 </td>
 </tr>
