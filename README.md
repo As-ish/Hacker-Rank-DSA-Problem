@@ -17,7 +17,7 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **11** |
+| Problems solved | **12** |
 | Primary language | **Java** |
 | Current streak | **4 days** |
 | Longest streak | **4 days** |
@@ -30,10 +30,10 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">10</td><td><code>█████████░</code> 90.9%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">11</td><td><code>█████████░</code> 91.7%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
-<tr><td><strong>HackerRank</strong></td><td align="right">1</td><td><code>█░░░░░░░░░</code> 9.1%</td><td><strong>🟢 Active</strong></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
+<tr><td><strong>HackerRank</strong></td><td align="right">1</td><td><code>█░░░░░░░░░</code> 8.3%</td><td><strong>🟢 Active</strong></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
 </table>
 
 ---
@@ -49,17 +49,17 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>3</strong></td><td align="right">27.3%</td></tr>
-<tr><td>🟡 Medium</td><td align="right"><strong>4</strong></td><td align="right">36.4%</td></tr>
-<tr><td>🔴 Hard</td><td align="right"><strong>3</strong></td><td align="right">27.3%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">9.1%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>11</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>4</strong></td><td align="right">33.3%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>4</strong></td><td align="right">33.3%</td></tr>
+<tr><td>🔴 Hard</td><td align="right"><strong>3</strong></td><td align="right">25.0%</td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">8.3%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>12</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">10</td><td align="right">90.9%</td><td>`█████░`</td></tr>
-<tr><td><strong>Java 7</strong></td><td align="right">1</td><td align="right">9.1%</td><td>`█░░░░░`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">11</td><td align="right">91.7%</td><td>`██████`</td></tr>
+<tr><td><strong>Java 7</strong></td><td align="right">1</td><td align="right">8.3%</td><td>`█░░░░░`</td></tr>
 </table>
 </details>
 
@@ -103,7 +103,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **25 problems** — 14 remaining.
+Next milestone: **25 problems** — 13 remaining.
 
 </details>
 
@@ -113,16 +113,16 @@ Next milestone: **25 problems** — 14 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/container-with-most-water/">11. Container With Most Water ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0011-container-with-most-water/0011-container-with-most-water.java">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/substring-with-concatenation-of-all-words/">30. Substring with Concatenation of All Words ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java">View code ↗</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/">28. Find the Index of the First Occurrence in a String ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java">View code ↗</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/reverse-integer/">7. Reverse Integer ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0007-reverse-integer/0007-reverse-integer.java">View code ↗</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://www.hackerrank.com/challenges/java-if-else/problem">Java If-Else ↗</a></td><td><kbd>🟩 HackerRank</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>&lt;/&gt; Java 7</kbd></td><td>28 Dec 2026</td><td><a href="HackerRank/java-if-else/java-if-else-java-7.txt">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/search-insert-position/">35. Search Insert Position ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0035-search-insert-position/0035-search-insert-position.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/container-with-most-water/">11. Container With Most Water ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0011-container-with-most-water/0011-container-with-most-water.java">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/substring-with-concatenation-of-all-words/">30. Substring with Concatenation of All Words ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java">View code ↗</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/">28. Find the Index of the First Occurrence in a String ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java">View code ↗</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/reverse-integer/">7. Reverse Integer ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>29 Dec 2026</td><td><a href="LeetCode/0007-reverse-integer/0007-reverse-integer.java">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>11 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>12 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -142,10 +142,11 @@ Next milestone: **25 problems** — 14 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🟢 Easy (3)</summary>
+<summary align="center">🟢 Easy (4)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [35. Search Insert Position](LeetCode/0035-search-insert-position/0035-search-insert-position.java) | LeetCode |
 | [28. Find the Index of the First Occurrence in a String](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | LeetCode |
 | [27. Remove Element](LeetCode/0027-remove-element/0027-remove-element.java) | LeetCode |
 | [3894. Traffic Signal Color](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | LeetCode |
@@ -213,10 +214,11 @@ Next milestone: **25 problems** — 14 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (10)</summary>
+<summary align="center">☕ Java (11)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [35. Search Insert Position](LeetCode/0035-search-insert-position/0035-search-insert-position.java) | LeetCode |
 | [11. Container With Most Water](LeetCode/0011-container-with-most-water/0011-container-with-most-water.java) | LeetCode |
 | [30. Substring with Concatenation of All Words](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) | LeetCode |
 | [28. Find the Index of the First Occurrence in a String](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | LeetCode |
@@ -272,6 +274,7 @@ Next milestone: **25 problems** — 14 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [35. 35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [Java](LeetCode/0035-search-insert-position/0035-search-insert-position.java) |
 | [11. 11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [Java](LeetCode/0011-container-with-most-water/0011-container-with-most-water.java) |
 | [30. 30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | [Java](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) |
 | [28. 28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [Java](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) |
@@ -281,6 +284,14 @@ Next milestone: **25 problems** — 14 remaining.
 | [5. 5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) |
 | [10. 10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) |
 | [3. 3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
+
+</td>
+<td valign="top">
+
+#### 🟠 [LeetCode](LeetCode/) (cont.)
+
+| Problem | Solution |
+| --- | --- |
 | [3894. 3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) |
 
 </td>
@@ -321,7 +332,7 @@ No solved problems recorded for this platform yet. Browse the [CodeChef director
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 11 Solved Problems</summary>
+<summary align="center">View All 12 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -329,23 +340,24 @@ No solved problems recorded for this platform yet. Browse the [CodeChef director
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0011-container-with-most-water/0011-container-with-most-water.java) | — |
-| 2 | [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) | — |
-| 3 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | — |
-| 4 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | — |
-| 5 | [Java If-Else](https://www.hackerrank.com/challenges/java-if-else/problem) | HackerRank | <kbd>⚪ Unknown</kbd> | Java 7 | 28 Dec 2026 | [Java 7](HackerRank/java-if-else/java-if-else-java-7.txt) | — |
-| 6 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | — |
-| 7 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0027-remove-element/0027-remove-element.java) | — |
-| 8 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | — |
-| 9 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) | — |
-| 10 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
+| 1 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0035-search-insert-position/0035-search-insert-position.java) | — |
+| 2 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0011-container-with-most-water/0011-container-with-most-water.java) | — |
+| 3 | [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) | — |
+| 4 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | — |
+| 5 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | — |
+| 6 | [Java If-Else](https://www.hackerrank.com/challenges/java-if-else/problem) | HackerRank | <kbd>⚪ Unknown</kbd> | Java 7 | 28 Dec 2026 | [Java 7](HackerRank/java-if-else/java-if-else-java-7.txt) | — |
+| 7 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | — |
+| 8 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0027-remove-element/0027-remove-element.java) | — |
+| 9 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | — |
+| 10 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) | — |
 
 </td>
 <td valign="top">
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
+| 11 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
+| 12 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
 
 </td>
 </tr>
