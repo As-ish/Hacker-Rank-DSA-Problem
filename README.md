@@ -17,7 +17,7 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **15** |
+| Problems solved | **16** |
 | Primary language | **Java** |
 | Current streak | **5 days** |
 | Longest streak | **5 days** |
@@ -30,10 +30,10 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">14</td><td><code>█████████░</code> 93.3%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">15</td><td><code>█████████░</code> 93.8%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
-<tr><td><strong>HackerRank</strong></td><td align="right">1</td><td><code>█░░░░░░░░░</code> 6.7%</td><td><strong>🟢 Active</strong></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
+<tr><td><strong>HackerRank</strong></td><td align="right">1</td><td><code>█░░░░░░░░░</code> 6.3%</td><td><strong>🟢 Active</strong></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
 </table>
 
 ---
@@ -49,17 +49,17 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>5</strong></td><td align="right">33.3%</td></tr>
-<tr><td>🟡 Medium</td><td align="right"><strong>5</strong></td><td align="right">33.3%</td></tr>
-<tr><td>🔴 Hard</td><td align="right"><strong>4</strong></td><td align="right">26.7%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">6.7%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>15</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>5</strong></td><td align="right">31.3%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>5</strong></td><td align="right">31.3%</td></tr>
+<tr><td>🔴 Hard</td><td align="right"><strong>5</strong></td><td align="right">31.3%</td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">6.3%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>16</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">14</td><td align="right">93.3%</td><td>`██████`</td></tr>
-<tr><td><strong>Java 7</strong></td><td align="right">1</td><td align="right">6.7%</td><td>`░░░░░░`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">15</td><td align="right">93.8%</td><td>`██████`</td></tr>
+<tr><td><strong>Java 7</strong></td><td align="right">1</td><td align="right">6.3%</td><td>`░░░░░░`</td></tr>
 </table>
 </details>
 
@@ -103,7 +103,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **25 problems** — 10 remaining.
+Next milestone: **25 problems** — 9 remaining.
 
 </details>
 
@@ -113,16 +113,16 @@ Next milestone: **25 problems** — 10 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/zigzag-conversion/">6. Zigzag Conversion ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/find-center-of-star-graph/">1791. Find Center of Star Graph ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java">View code ↗</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/longest-valid-parentheses/">32. Longest Valid Parentheses ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java">View code ↗</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/search-insert-position/">35. Search Insert Position ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0035-search-insert-position/0035-search-insert-position.java">View code ↗</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/container-with-most-water/">11. Container With Most Water ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0011-container-with-most-water/0011-container-with-most-water.java">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/reverse-nodes-in-k-group/">25. Reverse Nodes in k-Group ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/zigzag-conversion/">6. Zigzag Conversion ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/find-center-of-star-graph/">1791. Find Center of Star Graph ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java">View code ↗</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/longest-valid-parentheses/">32. Longest Valid Parentheses ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🔴 Hard</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java">View code ↗</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/search-insert-position/">35. Search Insert Position ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/0035-search-insert-position/0035-search-insert-position.java">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>15 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>16 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -163,10 +163,11 @@ Next milestone: **25 problems** — 10 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🔴 Hard (4)</summary>
+<summary align="center">🔴 Hard (5)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [25. Reverse Nodes in k-Group](LeetCode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) | LeetCode |
 | [32. Longest Valid Parentheses](LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java) | LeetCode |
 | [30. Substring with Concatenation of All Words](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) | LeetCode |
 | [23. Merge k Sorted Lists](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | LeetCode |
@@ -217,10 +218,11 @@ Next milestone: **25 problems** — 10 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (14)</summary>
+<summary align="center">☕ Java (15)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [25. Reverse Nodes in k-Group](LeetCode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) | LeetCode |
 | [6. Zigzag Conversion](LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java) | LeetCode |
 | [1791. Find Center of Star Graph](LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java) | LeetCode |
 | [32. Longest Valid Parentheses](LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java) | LeetCode |
@@ -280,6 +282,7 @@ Next milestone: **25 problems** — 10 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [25. 25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | [Java](LeetCode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [6. 6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | [Java](LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java) |
 | [1791. 1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [Java](LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java) |
 | [32. 32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | [Java](LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java) |
@@ -289,7 +292,6 @@ Next milestone: **25 problems** — 10 remaining.
 | [28. 28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [Java](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) |
 | [7. 7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) |
 | [23. 23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) |
-| [27. 27. Remove Element](https://leetcode.com/problems/remove-element/) | [Java](LeetCode/0027-remove-element/0027-remove-element.java) |
 
 </td>
 <td valign="top">
@@ -298,6 +300,7 @@ Next milestone: **25 problems** — 10 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [27. 27. Remove Element](https://leetcode.com/problems/remove-element/) | [Java](LeetCode/0027-remove-element/0027-remove-element.java) |
 | [5. 5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) |
 | [10. 10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) |
 | [3. 3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
@@ -341,7 +344,7 @@ No solved problems recorded for this platform yet. Browse the [CodeChef director
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 15 Solved Problems</summary>
+<summary align="center">View All 16 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -349,27 +352,28 @@ No solved problems recorded for this platform yet. Browse the [CodeChef director
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 31 Dec 2026 | [Java](LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java) | — |
-| 2 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 31 Dec 2026 | [Java](LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java) | — |
-| 3 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java) | — |
-| 4 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0035-search-insert-position/0035-search-insert-position.java) | — |
-| 5 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0011-container-with-most-water/0011-container-with-most-water.java) | — |
-| 6 | [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) | — |
-| 7 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | — |
-| 8 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | — |
-| 9 | [Java If-Else](https://www.hackerrank.com/challenges/java-if-else/problem) | HackerRank | <kbd>⚪ Unknown</kbd> | Java 7 | 28 Dec 2026 | [Java 7](HackerRank/java-if-else/java-if-else-java-7.txt) | — |
-| 10 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | — |
+| 1 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 31 Dec 2026 | [Java](LeetCode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) | — |
+| 2 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 31 Dec 2026 | [Java](LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java) | — |
+| 3 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 31 Dec 2026 | [Java](LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java) | — |
+| 4 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java) | — |
+| 5 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0035-search-insert-position/0035-search-insert-position.java) | — |
+| 6 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/0011-container-with-most-water/0011-container-with-most-water.java) | — |
+| 7 | [30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java) | — |
+| 8 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) | — |
+| 9 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 29 Dec 2026 | [Java](LeetCode/0007-reverse-integer/0007-reverse-integer.java) | — |
+| 10 | [Java If-Else](https://www.hackerrank.com/challenges/java-if-else/problem) | HackerRank | <kbd>⚪ Unknown</kbd> | Java 7 | 28 Dec 2026 | [Java 7](HackerRank/java-if-else/java-if-else-java-7.txt) | — |
 
 </td>
 <td valign="top">
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0027-remove-element/0027-remove-element.java) | — |
-| 12 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | — |
-| 13 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) | — |
-| 14 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
-| 15 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
+| 11 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) | — |
+| 12 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0027-remove-element/0027-remove-element.java) | — |
+| 13 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java) | — |
+| 14 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | LeetCode | <kbd>🔴 Hard</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0010-regular-expression-matching/0010-regular-expression-matching.java) | — |
+| 15 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) | — |
+| 16 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 27 Dec 2026 | [Java](LeetCode/3894-traffic-signal-color/3894-traffic-signal-color.java) | — |
 
 </td>
 </tr>
