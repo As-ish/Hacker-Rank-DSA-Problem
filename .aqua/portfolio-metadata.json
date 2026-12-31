@@ -5,19 +5,19 @@
   "brandingTemplateVersion": 1,
   "repository": "As-ish/Hacker-Rank-DSA-Problem",
   "account": "As-ish",
-  "uniqueProblems": 15,
+  "uniqueProblems": 16,
   "difficulty": {
     "easy": 5,
-    "hard": 4,
+    "hard": 5,
     "medium": 5,
     "unknown": 1
   },
   "languages": {
-    "Java": 14,
+    "Java": 15,
     "Java 7": 1
   },
   "platforms": {
     "hackerrank": 1,
-    "leetcode": 14
+    "leetcode": 15
   }
 }
